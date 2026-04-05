@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110">
+  <defs>
+    <style>
+      .logo-text { font-family: 'Helvetica Neue', 'Arial Black', Helvetica, Arial, sans-serif; font-weight: 900; font-size: 72px; letter-spacing: 4px; fill: #C8102E; }
+      .sub-text { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 18px; letter-spacing: 6px; fill: #C8102E; }
+      .reg { font-size: 18px; }
+    </style>
+  </defs>
+  <text class="logo-text" x="10" y="68">FIVE GUYS</text>
+  <text class="reg" x="378" y="40" fill="#C8102E" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="18">&#xAE;</text>
+  <text class="sub-text" x="50" y="98">BURGERS &amp; FRIES</text>
+</svg>
